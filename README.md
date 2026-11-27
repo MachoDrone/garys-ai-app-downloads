@@ -10,6 +10,8 @@ A tiny, native Android weather app with a glowing title screen, today's hourly f
 2. Open the downloaded file. Allow installation from your browser or file manager when Android asks.
 3. Open Gary's AI App, select **Hourly**, and choose your city or postal code.
 
+If an old phone browser cannot open the download link, download the APK on a computer and copy it to the phone over USB, then open it in the phone's file manager.
+
 Requires Android 5.0 or newer. Live weather and the full update-installation flow were verified on a stock Android 5.0.2 emulator. Gary's actual phone has not been tested. The same APK supports ARM, ARM64, and x86 phones. No Google account or Play Services required.
 
 The app also ran on an Android 16 emulator, but Google Play Protect rejected the in-app installation there. Its protection settings were left intact. Installation is subject to the phone's normal verification policies.

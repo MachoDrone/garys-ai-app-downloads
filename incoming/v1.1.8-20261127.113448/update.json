@@ -1,0 +1,9 @@
+{
+  "versionCode": 1008,
+  "versionName": "1.1.8-20261127.113448",
+  "minSdk": 21,
+  "sha256": "df9a48484572e23a04538d2ae57da69db002cbbfc606ca863c5978f5f0942398",
+  "apkUrl": "https://github.com/MachoDrone/garys-ai-app-downloads/releases/download/v1.1.8-20261127.113448/Garys-AI-App.apk",
+  "buildTimestampUtc": "2026-11-27T11:34:48Z",
+  "sourceCommit": "7f3cb30e497bc52bf453fdcd0868395f7cd829f6"
+}
